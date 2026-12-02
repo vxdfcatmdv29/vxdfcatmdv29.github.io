@@ -1,0 +1,1287 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>乡村大小通吃_乡村美食生活影像_大小通吃视频官网</title>
+<meta name="description" content="乡村大小通吃官方网站，专注乡村美食、乡土生活与在地文化的原创高清视频社区，以真实影像记录中国乡村的烟火与温度。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2571a'/%3E%3Ccircle cx='32' cy='28' r='13' fill='%23f6e7d3'/%3E%3Cpath d='M14 48c5-8 31-8 36 0z' fill='%23f6e7d3'/%3E%3C/svg%3E">
+<style>
+:root{
+  --amber:#c2571a;
+  --amber-deep:#8f3d0e;
+  --amber-soft:#f3a45c;
+  --cream:#faf3e8;
+  --cream-2:#f2e5d1;
+  --ink:#2c2118;
+  --ink-soft:#5b4a3a;
+  --line:#e2d3bd;
+  --green:#5d7a4a;
+  --shadow:0 10px 30px rgba(88,54,20,.10);
+  --radius:16px;
+  --sticky-h:108px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:var(--sticky-h);}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{margin:0;line-height:1.35;}
+p{margin:0;}
+button{font-family:inherit;cursor:pointer;}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px;}
+.mini{font-size:13px;color:var(--ink-soft);}
+
+/* ===== 顶部吸顶区：公告 + 页头 ===== */
+.sticky-top{
+  position:sticky;top:0;z-index:80;
+  background:rgba(250,243,232,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.notice-bar{
+  background:linear-gradient(90deg,var(--amber-deep),var(--amber) 55%,var(--amber-soft));
+  color:#fff5e9;
+  font-size:13.5px;
+  padding:8px 0;
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.notice-bar .tag{
+  background:rgba(255,255,255,.2);
+  border:1px solid rgba(255,255,255,.4);
+  border-radius:999px;
+  padding:1px 10px;
+  font-size:12px;
+  white-space:nowrap;
+  letter-spacing:.5px;
+}
+.notice-bar a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:600;white-space:nowrap;}
+.notice-msg{flex:1 1 260px;min-width:0;}
+header.site-head{padding:12px 0;}
+.head-inner{display:flex;align-items:center;gap:18px;flex-wrap:wrap;}
+.brand{display:flex;align-items:center;gap:10px;}
+.brand-mark{
+  width:42px;height:42px;border-radius:12px;flex:none;
+  background:radial-gradient(circle at 30% 25%,#f6e7d3 0 40%,var(--amber) 41% 100%);
+  display:grid;place-items:center;color:#fff;
+  font-weight:800;font-size:18px;letter-spacing:-1px;
+  box-shadow:inset 0 0 0 2px rgba(143,61,14,.35);
+}
+.brand-name{font-size:20px;font-weight:800;letter-spacing:.5px;}
+.brand-sub{font-size:11.5px;color:var(--ink-soft);letter-spacing:2px;}
+nav.main-nav{margin-left:auto;display:flex;align-items:center;gap:4px;flex-wrap:wrap;}
+nav.main-nav a{
+  padding:6px 12px;border-radius:999px;font-size:14.5px;font-weight:500;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:var(--cream-2);color:var(--amber-deep);}
+.search-box{
+  display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:5px 6px 5px 14px;min-width:220px;
+}
+.search-box input{
+  border:0;outline:none;background:transparent;font-size:14px;width:100%;color:var(--ink);
+  padding:4px 0;font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--amber);color:#fff;border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:600;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:8px 12px;font-size:14px;font-weight:600;color:var(--ink);
+}
+.search-feedback{font-size:13px;color:var(--amber-deep);padding:4px 4px 0;min-height:1px;}
+
+/* ===== 首屏 ===== */
+.hero{padding:44px 0 20px;}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:40px;align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;
+  letter-spacing:1.5px;color:var(--amber-deep);background:var(--cream-2);
+  border-radius:999px;padding:5px 14px;margin-bottom:18px;
+}
+h1{
+  font-size:clamp(30px,4.6vw,50px);font-weight:900;letter-spacing:-.5px;line-height:1.2;
+  color:var(--ink);
+}
+h1 span{color:var(--amber);}
+.hero-lead{font-size:16.5px;color:var(--ink-soft);margin-top:16px;max-width:56ch;}
+.hero-intro{
+  margin-top:20px;font-size:14.5px;color:var(--ink-soft);
+  border-left:3px solid var(--amber-soft);padding-left:16px;
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;}
+.btn{
+  border-radius:999px;padding:11px 22px;font-size:14.5px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s;
+  display:inline-flex;align-items:center;gap:8px;
+}
+.btn:hover{transform:translateY(-1px);}
+.btn-primary{background:var(--amber);color:#fff;box-shadow:0 8px 20px rgba(194,87,26,.28);}
+.btn-primary:hover{background:var(--amber-deep);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--amber-soft);color:var(--amber-deep);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;
+}
+.stat b{display:block;font-size:23px;color:var(--amber-deep);letter-spacing:-.5px;}
+.stat small{font-size:12px;color:var(--ink-soft);}
+.hero-visual{position:relative;}
+.hero-visual img{border-radius:22px;width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:var(--shadow);}
+.hero-chip{
+  position:absolute;left:-10px;bottom:24px;background:#fff;border-radius:14px;
+  padding:10px 16px;box-shadow:var(--shadow);font-size:13px;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;gap:8px;max-width:88%;
+}
+.hero-chip .dot{width:9px;height:9px;border-radius:50%;background:var(--green);flex:none;}
+
+/* ===== 通用 section ===== */
+section{padding:52px 0;}
+.sec-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:20px;
+  margin-bottom:26px;flex-wrap:wrap;
+}
+.sec-head h2{font-size:clamp(23px,3vw,32px);font-weight:900;letter-spacing:-.4px;}
+.sec-head h2 em{font-style:normal;color:var(--amber);}
+.sec-head p{font-size:14px;color:var(--ink-soft);max-width:52ch;}
+.section-alt{background:var(--cream-2);}
+.section-plain{background:#fff;}
+.kicker{
+  font-size:12px;font-weight:800;letter-spacing:2px;color:var(--amber-deep);
+  text-transform:uppercase;display:block;margin-bottom:8px;
+}
+
+/* ===== 关键词解析（长文） ===== */
+.longtext{max-width:860px;}
+.longtext h3{font-size:19.5px;font-weight:800;margin:26px 0 10px;color:var(--amber-deep);}
+.longtext p{margin-bottom:14px;font-size:15px;color:var(--ink-soft);}
+.longtext p strong{color:var(--ink);}
+.longtext .pull{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--amber);
+  border-radius:12px;padding:16px 20px;margin:20px 0;font-size:14.5px;color:var(--ink-soft);
+}
+
+/* ===== 焦点内容 ===== */
+.focus-grid{
+  display:grid;grid-template-columns:minmax(0,5fr) minmax(0,3fr);gap:26px;
+}
+.focus-main{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+}
+.focus-main img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.focus-main .body{padding:20px 22px 22px;}
+.focus-main h3{font-size:21px;font-weight:800;margin-bottom:8px;}
+.focus-main p{font-size:14px;color:var(--ink-soft);}
+.focus-list{display:flex;flex-direction:column;gap:14px;}
+.focus-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+  transition:border-color .2s,transform .2s;
+}
+.focus-item:hover{border-color:var(--amber-soft);transform:translateX(3px);}
+.focus-item h3{font-size:15.5px;font-weight:700;margin-bottom:4px;}
+.focus-item p{font-size:13px;color:var(--ink-soft);}
+.meta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--ink-soft);margin-top:6px;}
+.meta b{color:var(--amber-deep);font-weight:700;}
+
+/* ===== 视频列表 ===== */
+.video-list{display:flex;flex-direction:column;gap:16px;}
+.video-row{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:start;
+  transition:box-shadow .2s,border-color .2s;
+}
+.video-row:hover{box-shadow:var(--shadow);border-color:var(--amber-soft);}
+.video-row h3{font-size:17px;font-weight:800;margin-bottom:6px;}
+.video-row p{font-size:13.8px;color:var(--ink-soft);}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;}
+.tag{
+  font-size:12px;background:var(--cream-2);color:var(--amber-deep);border-radius:999px;
+  padding:2px 10px;font-weight:600;
+}
+.actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;
+  font-size:12.5px;color:var(--ink-soft);display:inline-flex;align-items:center;gap:6px;
+  transition:all .18s;white-space:nowrap;
+}
+.icon-btn:hover{border-color:var(--amber);color:var(--amber-deep);}
+.icon-btn.is-on{background:var(--amber);border-color:var(--amber);color:#fff;}
+.thumb-row{
+  display:grid;grid-template-columns:minmax(0,1fr);gap:0;
+}
+.thumb-row img{
+  border-radius:12px;aspect-ratio:16/9;object-fit:cover;width:100%;margin-bottom:12px;
+}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.topic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;display:flex;flex-direction:column;gap:10px;box-shadow:0 4px 16px rgba(88,54,20,.05);
+}
+.topic-card .status{
+  align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:1px;
+  border-radius:999px;padding:2px 10px;background:#eaf1e2;color:var(--green);
+}
+.topic-card .status.hot{background:#fbe7d8;color:var(--amber-deep);}
+.topic-card h3{font-size:17.5px;font-weight:800;}
+.topic-card p{font-size:13.2px;color:var(--ink-soft);}
+.topic-card ul{margin:8px 0 0;padding-left:18px;font-size:13px;color:var(--ink-soft);}
+.topic-card li{margin-bottom:4px;}
+
+/* ===== 作者矩阵（双列简介） ===== */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+.author-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;display:flex;gap:16px;align-items:flex-start;
+}
+.avatar{
+  width:56px;height:56px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-weight:800;font-size:20px;color:#fff;letter-spacing:-1px;
+}
+.avatar.a1{background:linear-gradient(135deg,#c2571a,#f3a45c);}
+.avatar.a2{background:linear-gradient(135deg,#5d7a4a,#9ab87b);}
+.avatar.a3{background:linear-gradient(135deg,#8f3d0e,#d98b54);}
+.avatar.a4{background:linear-gradient(135deg,#3f5d70,#7fa3b8);}
+.avatar.a5{background:linear-gradient(135deg,#7a5a3a,#c9a878);}
+.avatar.a6{background:linear-gradient(135deg,#a64b3c,#e0937f);}
+.author-card h3{font-size:16.5px;font-weight:800;margin-bottom:2px;}
+.author-card .field{font-size:12.5px;color:var(--amber-deep);font-weight:700;}
+.author-card p{font-size:13px;color:var(--ink-soft);margin-top:6px;}
+.author-card .nums{display:flex;gap:14px;font-size:12.5px;color:var(--ink-soft);margin-top:8px;}
+.author-card .nums b{color:var(--ink);}
+.author-more{
+  margin-top:10px;border:0;background:none;color:var(--amber-deep);font-weight:700;font-size:13px;padding:0;
+  text-decoration:underline;text-underline-offset:3px;
+}
+
+/* ===== 榜单/评价 ===== */
+.rank-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px;}
+.rank-tab{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 16px;font-size:13.5px;font-weight:700;color:var(--ink-soft);
+}
+.rank-tab.active{background:var(--ink);color:#fff;border-color:var(--ink);}
+.rank-list{display:flex;flex-direction:column;gap:10px;}
+.rank-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;
+  display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:12px;align-items:center;
+}
+.rank-no{font-size:16px;font-weight:900;color:var(--amber);text-align:center;}
+.rank-item h4{font-size:14.5px;font-weight:700;}
+.rank-item small{font-size:12.5px;color:var(--ink-soft);}
+.rank-score{font-size:13px;font-weight:800;color:var(--amber-deep);white-space:nowrap;}
+
+.comment-wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+}
+.comment .who{display:flex;align-items:center;gap:10px;margin-bottom:8px;}
+.comment .who .avatar{width:34px;height:34px;font-size:14px;}
+.comment .who b{font-size:13.5px;}
+.comment .who span{font-size:12px;color:var(--ink-soft);}
+.comment p{font-size:13.4px;color:var(--ink-soft);}
+.quote-block{
+  grid-column:1/-1;background:var(--ink);color:#f6e7d3;border-radius:var(--radius);padding:26px 28px;
+}
+.quote-block p{font-size:17px;line-height:1.7;font-weight:600;color:#f6e7d3;}
+.quote-block cite{display:block;margin-top:12px;font-style:normal;font-size:13px;color:#d8b894;}
+
+/* ===== 企业动态 / FAQ ===== */
+.news-list{display:flex;flex-direction:column;gap:0;}
+.news-item{
+  display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:16px 0;
+  border-bottom:1px dashed var(--line);align-items:baseline;
+}
+.news-item:last-child{border-bottom:0;}
+.news-date{font-size:13px;font-weight:700;color:var(--amber-deep);}
+.news-item h3{font-size:15.5px;font-weight:700;margin-bottom:3px;}
+.news-item p{font-size:13.2px;color:var(--ink-soft);}
+
+.faq-list{display:flex;flex-direction:column;gap:10px;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;
+}
+details summary{
+  cursor:pointer;list-style:none;padding:14px 18px;font-weight:700;font-size:14.5px;
+  display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+details summary::-webkit-details-marker{display:none;}
+details summary::after{content:"+";font-size:18px;color:var(--amber);font-weight:800;line-height:1;}
+details[open] summary::after{content:"–";}
+details[open] summary{border-bottom:1px solid var(--line);background:var(--cream-2);}
+details .faq-body{padding:14px 18px;font-size:13.6px;color:var(--ink-soft);}
+
+/* ===== 合作 & 投稿 ===== */
+.partner-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 14px;text-align:center;
+  font-size:14px;font-weight:700;color:var(--ink-soft);
+}
+.partner small{display:block;font-size:11.5px;color:var(--ink-soft);font-weight:500;margin-top:4px;}
+
+.submit-band{
+  background:linear-gradient(120deg,var(--amber-deep),var(--amber));
+  border-radius:22px;color:#fff7ec;padding:34px 32px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;
+}
+.submit-band h2{font-size:clamp(22px,3vw,28px);font-weight:900;}
+.submit-band p{font-size:14px;margin-top:8px;color:#ffe9d2;max-width:56ch;}
+.submit-band .btn{background:#fff;color:var(--amber-deep);border-color:#fff;}
+
+/* ===== 页脚 ===== */
+footer{background:#2c2118;color:#cbb8a3;padding:46px 0 30px;font-size:13.4px;}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px;}
+footer h4{color:#f2e5d1;font-size:14.5px;font-weight:800;margin-bottom:10px;}
+footer a{color:#cbb8a3;}
+footer a:hover{color:#f3a45c;}
+.foot-links{display:flex;flex-direction:column;gap:6px;}
+.foot-brand b{color:#fff;font-size:17px;display:block;margin-bottom:8px;}
+.foot-bottom{
+  margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#9c8a76;
+}
+
+/* ===== 弹窗 & toast ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(44,33,24,.55);display:none;place-items:center;z-index:200;padding:20px;
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:var(--cream);border-radius:18px;max-width:520px;width:100%;padding:26px 26px 22px;
+  box-shadow:0 30px 60px rgba(0,0,0,.25);max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:19px;font-weight:900;margin-bottom:10px;}
+.modal p{font-size:14px;color:var(--ink-soft);margin-bottom:10px;}
+.modal textarea,.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-family:inherit;
+  font-size:14px;background:#fff;margin-bottom:10px;resize:vertical;color:var(--ink);
+}
+.modal textarea{min-height:110px;}
+.modal .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:6px;}
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:10px 20px;border-radius:999px;font-size:13.5px;z-index:300;
+  transition:opacity .25s,transform .25s;max-width:86vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--amber-deep);font-size:18px;font-weight:800;
+  box-shadow:var(--shadow);display:none;place-items:center;z-index:90;
+}
+#toTop.show{display:grid;}
+
+/* ===== 响应式 ===== */
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);}
+  .hero-visual{order:-1;}
+  .hero-visual img{aspect-ratio:16/10;}
+  .focus-grid{grid-template-columns:minmax(0,1fr);}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .partner-wall{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .submit-band{grid-template-columns:minmax(0,1fr);}
+}
+@media(max-width:780px){
+  :root{--sticky-h:100px;}
+  nav.main-nav{
+    display:none;width:100%;order:5;flex-direction:column;align-items:stretch;gap:2px;
+    padding:8px 0 4px;border-top:1px solid var(--line);margin-left:0;
+  }
+  nav.main-nav.open{display:flex;}
+  nav.main-nav a{padding:10px 12px;border-radius:10px;}
+  .nav-toggle{display:inline-block;margin-left:auto;}
+  .search-box{min-width:0;width:100%;order:4;}
+  .head-inner{gap:10px;}
+  .author-grid,.comment-wrap{grid-template-columns:minmax(0,1fr);}
+  .video-row{grid-template-columns:minmax(0,1fr);}
+  .actions{justify-content:flex-start;}
+  .news-item{grid-template-columns:minmax(0,1fr);gap:2px;}
+  .topic-grid{grid-template-columns:minmax(0,1fr);}
+  section{padding:38px 0;}
+  .foot-grid{grid-template-columns:minmax(0,1fr);}
+}
+@media(max-width:480px){
+  .hero-stats{grid-template-columns:minmax(0,1fr);}
+  .partner-wall{grid-template-columns:minmax(0,1fr);}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头（吸顶） -->
+<div class="sticky-top">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="tag">新增</span>
+      <span class="notice-msg">《乡村大小通吃·秋收灶台特辑》第 12 集上线，首批「灶台挑战」报名通道已开放。</span>
+      <a href="#videos">立即观看 →</a>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="乡村大小通吃官方网站首页">
+        <span class="brand-mark" aria-hidden="true">乡</span>
+        <span>
+          <span class="brand-name">乡村大小通吃</span>
+          <span class="brand-sub">XIANGTONG FOOD FILM</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#about">品牌介绍</a>
+        <a href="#videos">视频内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#chart">口碑榜</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="搜索乡村美食、灶台、腊味…" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero" id="about">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="hero-tag">乡村美食影像 · 官方网站</span>
+        <h1>乡村大小通吃：<span>一桌烟火</span>，从田埂到灶台</h1>
+        <p class="hero-lead">我们是一家深耕乡村美食与乡土生活记录的原创视频品牌，用高清镜头把田埂、灶台、集市与团圆饭，做成可以被反复观看的乡村影像。</p>
+        <p class="hero-intro">作为持续运营的乡村内容平台，乡村大小通吃官方网站汇聚企业自制栏目、签约创作者与社区投稿，围绕「大小通吃」的朴素理念——不分大菜小菜、不分大集小院，只要好吃、真实、有来处，就值得一次完整的记录与讲述。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">进入视频专区</a>
+          <a class="btn btn-ghost" href="#topics">查看专题企划</a>
+          <button class="btn btn-ghost" type="button" data-open="submitModal">我要投稿</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b data-count="1860">0</b><small>原创精品内容（条）</small></div>
+          <div class="stat"><b data-count="46">0</b><small>签约乡村创作者（位）</small></div>
+          <div class="stat"><b data-count="128">0</b><small>覆盖县域与村落（个）</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 800'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f3a45c'/%3E%3Cstop offset='0.55' stop-color='%23e08a4d'/%3E%3Cstop offset='1' stop-color='%23c2571a'/%3E%3C/linearGradient%3E%3ClinearGradient id='field' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%237f8f4a'/%3E%3Cstop offset='1' stop-color='%234a5c2e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='800' fill='url(%23sky)'/%3E%3Ccircle cx='470' cy='190' r='78' fill='%23ffe6bf' opacity='0.92'/%3E%3Cpath d='M0 470 L160 400 L300 460 L440 405 L640 480 L640 800 L0 800 Z' fill='url(%23field)'/%3E%3Cpath d='M0 590 Q160 540 320 585 T640 570 L640 800 L0 800 Z' fill='%233b4a24'/%3E%3Crect x='120' y='470' width='180' height='130' fill='%23f6e7d3' opacity='0.94'/%3E%3Cpath d='M100 470 L210 392 L320 470 Z' fill='%238f3d0e'/%3E%3Crect x='190' y='520' width='42' height='80' fill='%23a4522a'/%3E%3Crect x='250' y='505' width='34' height='30' fill='%23c2571a'/%3E%3Cpath d='M420 700 q30 -90 66 -104 q-40 46 -38 104 z' fill='%23e7d3a2'/%3E%3Cpath d='M420 700 q-26 -96 -70 -112 q46 42 42 112 z' fill='%23cbb87a'/%3E%3Ccircle cx='420' cy='700' r='16' fill='%23f2b544'/%3E%3Cpath d='M0 730 q120 -30 250 -8 t250 -6 t140 14 L640 800 L0 800 Z' fill='%232c3a1e'/%3E%3C/svg%3E" alt="黄昏田埂上亮着灯的乡村灶房与远处金黄色稻田" width="640" height="800">
+        <div class="hero-chip"><span class="dot"></span>本周更新 8 条 · 社区投稿 132 条</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 + 视频流 -->
+  <section id="videos" class="section-plain">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Focus &amp; Stream</span>
+          <h2>本期精选：<em>乡村大小通吃</em>的四种吃法</h2>
+          <p>从一锅柴火饭到一场村宴，我们把「大小」都拍成了具体的人、具体的味道。</p>
+        </div>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-main">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='k' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232c2118'/%3E%3Cstop offset='1' stop-color='%235b4a3a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23k)'/%3E%3Crect x='120' y='210' width='560' height='26' rx='13' fill='%233f3226'/%3E%3Cellipse cx='400' cy='250' rx='210' ry='34' fill='%23c2571a' opacity='0.35'/%3E%3Ccircle cx='400' cy='196' r='72' fill='%23e7d3a2'/%3E%3Ccircle cx='400' cy='196' r='52' fill='%23f6e7d3'/%3E%3Ccircle cx='382' cy='186' r='9' fill='%23a4522a'/%3E%3Ccircle cx='418' cy='204' r='7' fill='%237f8f4a'/%3E%3Ccircle cx='404' cy='170' r='6' fill='%23c2571a'/%3E%3Cpath d='M300 120 q40 -50 90 -20' stroke='%23f3a45c' stroke-width='8' fill='none' stroke-linecap='round' opacity='0.7'/%3E%3Cpath d='M430 104 q46 -26 76 12' stroke='%23f3a45c' stroke-width='8' fill='none' stroke-linecap='round' opacity='0.5'/%3E%3Crect x='150' y='300' width='120' height='16' rx='8' fill='%238f3d0e' opacity='0.6'/%3E%3Crect x='530' y='300' width='120' height='16' rx='8' fill='%238f3d0e' opacity='0.6'/%3E%3C/svg%3E" alt="柴火灶上翻滚的米饭与冒着热气的铁锅特写" width="800" height="450">
+          <div class="body">
+            <span class="tag">重点推荐</span>
+            <h3 style="margin-top:10px;">一锅柴火饭的三小时：从淘米到刮锅巴</h3>
+            <p>我们跟着贵州黔东南的吴阿婆，记录她用老灶台煮一锅够十人吃的柴火饭。淘米水喂猪、米汤留给小孩、锅巴泡汤是午饭的最后一口——乡村大小通吃的逻辑，从来不是吃得多，而是吃得完整。</p>
+            <div class="meta">
+              <span>作者：<b>吴阿婆的灶台</b></span>
+              <span>播放 <b>42.6万</b></span>
+              <span>点赞 <b>3.8万</b></span>
+              <span>收藏 <b>1.2万</b></span>
+            </div>
+            <div class="actions" style="justify-content:flex-start;margin-top:12px;">
+              <button class="icon-btn" type="button" data-like>♥ 点赞 <span>3.8万</span></button>
+              <button class="icon-btn" type="button" data-fav>☆ 收藏</button>
+              <button class="icon-btn" type="button" data-share>复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-list">
+          <article class="focus-item">
+            <h3>村口小卖部的二十种辣条测评</h3>
+            <p>大超市没有的味道，小卖部全有。我们用一下午把整面货架吃了一遍。</p>
+            <div class="meta"><span>测评 · 作者：<b>三妹赶集</b></span><span>播放 <b>18.3万</b></span></div>
+          </article>
+          <article class="focus-item">
+            <h3>一个人也要好好吃饭：独居奶奶的三菜一汤</h3>
+            <p>七十岁独居，菜园三垄，灶台一口。她说小菜也要摆盘，日子才不像将就。</p>
+            <div class="meta"><span>日常记录 · 作者：<b>山坳里的李奶奶</b></span><span>播放 <b>26.1万</b></span></div>
+          </article>
+          <article class="focus-item">
+            <h3>办一场三十桌的村宴，需要多少人手？</h3>
+            <p>四个厨师、六个帮工、两口大锅，从凌晨三点忙到下午两点，村宴的后厨比前厅精彩。</p>
+            <div class="meta"><span>幕后 · 作者：<b>村宴摄影组</b></span><span>播放 <b>35.7万</b></span></div>
+          </article>
+        </div>
+      </div>
+
+      <div style="margin-top:34px;">
+        <div class="sec-head" style="margin-bottom:18px;">
+          <div>
+            <h2 style="font-size:22px;">正在热播的视频流</h2>
+            <p>每一条都附标签、作者与数据，方便你按口味慢慢挑。</p>
+          </div>
+        </div>
+
+        <div class="video-list">
+          <article class="video-row">
+            <div>
+              <h3>腊味晒满屋檐的那个下午</h3>
+              <p>湖南湘西的冬月，家家户户把腊肉挂上梁。我们记录了腌、熏、晾、收四个步骤，也记录了一家人围着火塘分肉的热闹。</p>
+              <div class="tags"><span class="tag">在地文化</span><span class="tag">腊味</span><span class="tag">冬日</span></div>
+              <div class="meta"><span>作者：<b>腊味老周</b></span><span>播放 <b>31.4万</b></span><span>点赞 <b>2.6万</b></span><span>收藏 <b>9,800</b></span></div>
+            </div>
+            <div class="actions">
+              <button class="icon-btn" type="button" data-like>♥ 点赞 <span>2.6万</span></button>
+              <button class="icon-btn" type="button" data-fav>☆ 收藏</button>
+              <button class="icon-btn" type="button" data-comment>评论</button>
+            </div>
+          </article>
+
+          <article class="video-row">
+            <div>
+              <h3>跟着奶奶学做八宝饭：一步都不省</h3>
+              <p>泡米六小时、蒸两遍、拌猪油、摆果脯，奶奶说这道甜饭是过年才有的体面。教程按步骤拆成七段，新手也能跟着做。</p>
+              <div class="tags"><span class="tag">教程干货</span><span class="tag">年味</span><span class="tag">甜食</span></div>
+              <div class="meta"><span>作者：<b>山坳里的李奶奶</b></span><span>播放 <b>22.8万</b></span><span>点赞 <b>1.9万</b></span><span>收藏 <b>1.4万</b></span></div>
+            </div>
+            <div class="actions">
+              <button class="icon-btn" type="button" data-like>♥ 点赞 <span>1.9万</span></button>
+              <button class="icon-btn" type="button" data-fav>☆ 收藏</button>
+              <button class="icon-btn" type="button" data-comment>评论</button>
+            </div>
+          </article>
+
+          <article class="video-row">
+            <div class="thumb-row">
+              <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Crect width='800' height='450' fill='%23f2e5d1'/%3E%3Ccircle cx='640' cy='110' r='62' fill='%23f3a45c'/%3E%3Cpath d='M0 330 q200 -60 400 -20 t400 -30 L800 450 L0 450 Z' fill='%237f8f4a'/%3E%3Crect x='90' y='240' width='210' height='130' fill='%23faf3e8' stroke='%23c2571a' stroke-width='4'/%3E%3Cpath d='M70 240 L195 168 L320 240 Z' fill='%238f3d0e'/%3E%3Crect x='380' y='270' width='130' height='100' fill='%23c2571a' opacity='0.85'/%3E%3Ccircle cx='420' cy='250' r='22' fill='%23f2b544'/%3E%3Ccircle cx='470' cy='250' r='22' fill='%23f2b544'/%3E%3Ccircle cx='445' cy='225' r='22' fill='%23e08a4d'/%3E%3Crect x='560' y='300' width='160' height='70' rx='10' fill='%233f3226'/%3E%3C/svg%3E" alt="乡村集市上摆满南瓜和陶罐的摊位" width="800" height="450">
+              <h3>赶集日：一条街吃过去要多少钱</h3>
+              <p>我们带着一百块进集市，从油炸粑粑吃到现磨豆花，顺便采访了三位摆摊二十年的老人。乡村大小通吃的「通吃」，大概就是这种不讲排场的丰盛。</p>
+              <div class="tags"><span class="tag">城市探索</span><span class="tag">赶集</span><span class="tag">市井</span></div>
+              <div class="meta"><span>作者：<b>三妹赶集</b></span><span>播放 <b>46.2万</b></span><span>点赞 <b>4.1万</b></span><span>收藏 <b>1.6万</b></span></div>
+            </div>
+            <div class="actions">
+              <button class="icon-btn" type="button" data-like>♥ 点赞 <span>4.1万</span></button>
+              <button class="icon-btn" type="button" data-fav>☆ 收藏</button>
+              <button class="icon-btn" type="button" data-comment>评论</button>
+            </div>
+          </article>
+
+          <article class="video-row">
+            <div>
+              <h3>把外婆的腌菜方子做成了标准流程</h3>
+              <p>盐、辣椒、姜、白酒，比例反复试了十一版。这一期既有家庭版，也有适合小作坊的批量版本。</p>
+              <div class="tags"><span class="tag">实用技巧</span><span class="tag">腌菜</span><span class="tag">配方</span></div>
+              <div class="meta"><span>作者：<b>腌菜不将就</b></span><span>播放 <b>15.6万</b></span><span>点赞 <b>1.3万</b></span><span>收藏 <b>1.1万</b></span></div>
+            </div>
+            <div class="actions">
+              <button class="icon-btn" type="button" data-like>♥ 点赞 <span>1.3万</span></button>
+              <button class="icon-btn" type="button" data-fav>☆ 收藏</button>
+              <button class="icon-btn" type="button" data-comment>评论</button>
+            </div>
+          </article>
+
+          <article class="video-row">
+            <div>
+              <h3>山里的早餐：五点起床的生火声</h3>
+              <p>没有配乐的纪录片式记录，只有柴火噼啪、水开、碗筷碰撞。有人说这才是真正的助眠视频。</p>
+              <div class="tags"><span class="tag">治愈影像</span><span class="tag">早餐</span><span class="tag">声音</span></div>
+              <div class="meta"><span>作者：<b>灶台声场</b></span><span>播放 <b>28.9万</b></span><span>点赞 <b>2.4万</b></span><span>收藏 <b>1.9万</b></span></div>
+            </div>
+            <div class="actions">
+              <button class="icon-btn" type="button" data-like>♥ 点赞 <span>2.4万</span></button>
+              <button class="icon-btn" type="button" data-fav>☆ 收藏</button>
+              <button class="icon-btn" type="button" data-comment>评论</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词深度解析（长文） -->
+  <section class="section-alt" id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Brand Story</span>
+          <h2>关于「<em>乡村大小通吃</em>」：我们为什么拍乡村</h2>
+          <p>一家乡村美食视频品牌的自我说明：从名字到镜头，从选题到社区。</p>
+        </div>
+      </div>
+      <div class="longtext">
+        <h3>一、名字里的两种态度：大席与小菜同样值得</h3>
+        <p>「乡村大小通吃」这个名字，最早来自我们团队在湖南乡下的一次拍摄。那天村里办寿宴，三十桌流水席摆在晒谷场上，厨师用两口大锅同时出菜；而同一天下午，隔壁独居的老人只在自家小灶上煮了一碗面，卧了一个蛋。两顿饭被我们剪进了同一条片子，播放数据意外地好，评论区吵得最热的一句话是：<strong>“大席是热闹，小灶才是日子。”</strong></p>
+        <p>于是我们把这句话变成了品牌主张。乡村大小通吃，不是鼓励吃得更多，而是坚持把「大的」和「小的」放在同一台摄像机前：大席、大集、大锅、大手艺，小院、小灶、小菜、小心思。<strong>乡村大小通吃的官方网站</strong>因此不做单一爆款逻辑，而是围绕「完整的一餐」建立内容结构——食材从哪里来、火候怎么控制、谁在吃、吃完之后灶台怎么收。这种结构让我们的视频有一种不同于城市美食节目的节奏：慢，但每一步都有信息量。</p>
+        <div class="pull">我们内部有一条选题铁律：每条视频至少回答一个具体问题。比如“柴火饭为什么比电饭煲香”“腊肉为什么要熏够四十天”“村宴的三十桌怎么排菜”。没有问题的画面再美，也不进正片。</div>
+
+        <h3>二、内容生态怎么搭：企业自制、签约创作者与社区投稿</h3>
+        <p>作为一家持续运营的乡村内容平台，乡村大小通吃采用三层内容生态。第一层是<strong>企业自制栏目</strong>，由品牌影像组完成，全年稳定更新，负责建立品质基准与行业口碑，比如《灶台档案》《村宴现场》《赶集地图》三个长线系列。第二层是<strong>签约创作者</strong>，目前有 46 位乡村创作者与我们长期合作，覆盖西南、华北、东北与江南四大区域，他们的个人风格强烈，是社区活力的主要来源。第三层是<strong>社区投稿</strong>，任何人都可以通过官网投稿入口上传素材，我们提供剪辑支持与正版授权，让普通人的一顿饭也有机会成为精品内容。</p>
+        <p>这三层不是彼此替代的关系。自制栏目负责难度与深度，签约创作者负责持续更新与风格多样性，社区投稿负责真实与广度。我们每周会做一次内部内容会，把三类内容放在一起看数据、看评论、看选题重复度，避免同一道菜被反复拍、同一个村落被反复消费。<strong>内容生态的健康，比单条视频的爆款更值得我们投入。</strong></p>
+        <p>在技术上，我们坚持高清拍摄与现场收音。乡村环境的光线复杂、噪音多，但这恰恰是真实感的一部分。我们不为画面去修饰掉鸡鸣狗叫，也不为好看去摆盘摆到失真。很多观众说看我们的视频像回了一趟老家，这种评价比任何奖项都重要。</p>
+
+        <h3>三、社区与创作者：让「通吃」成为一种互相成全</h3>
+        <p>乡村大小通吃的社区氛围，和很多美食社区不太一样。这里的评论区常见的是经验交换：有人问腌菜坛子要不要压石头，有人补充自家熏腊肉用的是柏树枝，有人提醒某地赶集日是农历三六九。我们把这些高频讨论整理成《灶台问答》栏目，由创作者答疑，再回流到视频选题里去。<strong>社区不是流量池，而是选题库和知识库。</strong></p>
+        <p>对创作者，我们提供三件实在的事：一是拍摄支持，包括设备借用与剪辑协助；二是正版授权与商用规范，让乡村手艺人的方子被尊重；三是分成与曝光机制，让认真拍的人能持续拍下去。我们内部把创作者称为“灶台作者”，因为他们的镜头大多从一个灶台开始，也大多围绕一个家庭展开。这种亲密的视角，是乡村大小通吃最珍贵的东西。</p>
+        <p>同时我们也清楚边界。拍摄前必须征得拍摄对象同意，涉及老人和孩子的镜头一律谨慎处理；涉及地方特产与手艺的内容，我们会在片中标注来源与村落，不做模糊化处理。<strong>真实、温暖、有出处</strong>，是我们对每一条乡村视频的最低要求，也是这个品牌能被信任的原因。</p>
+
+        <h3>四、未来：把乡村的「大小」继续拍下去</h3>
+        <p>接下来一年，乡村大小通吃会推进三件事。第一，完成《灶台档案》第二季，走进 30 个县域，记录 30 种不同的灶台形制与用火方式。第二，开放「灶台挑战」创作者比赛，设置报名、上传、投票与展映四个环节，让更多乡村影像被看见。第三，建立乡村食材与手艺的公开资料库，把视频里的配方、步骤、时令整理成可检索的图文攻略，供社区免费使用。</p>
+        <p>我们相信，一个视频品牌的价值不只在于播了多少次，而在于它是否让某些正在消失的东西被留住。乡村大小通吃会继续做那个愿意在灶台边多站一会儿的团队——看火、看人、看一顿饭怎么从土地走到碗里。<strong>这就是我们理解的官方网站该有的分量：不是门面，而是长期的承诺。</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Series</span>
+          <h2>专题企划：<em>乡村大小通吃</em>的三个长线栏目</h2>
+          <p>每个专题都有固定更新节奏与内容清单，方便追更。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <span class="status hot">更新中 · 每周四</span>
+          <h3>灶台档案</h3>
+          <p>记录不同地域的灶台形制、用火方式与一餐的完整流程，从砌灶到熄火。</p>
+          <ul>
+            <li>第 11 集：土灶、砖灶与节柴灶的区别</li>
+            <li>第 12 集：秋收灶台特辑（本期上新）</li>
+            <li>第 13 集：一个人住的灶台怎么设计</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="status">更新中 · 每月一期</span>
+          <h3>村宴现场</h3>
+          <p>跟拍乡村红白事与节庆宴席，重点拍后厨、排菜与人情往来。</p>
+          <ul>
+            <li>三十桌流水席的备菜时间表</li>
+            <li>村宴厨师的四口锅与一把刀</li>
+            <li>散席之后：剩菜去哪了</li>
+          </ul>
+        </article>
+        <article class="topic-card">
+          <span class="status">筹备中 · 开放报名</span>
+          <h3>赶集地图</h3>
+          <p>以县域为单位绘制赶集地图，标注集日、特色摊位与必吃小食。</p>
+          <ul>
+            <li>西南片区：五天一场的轮转集市</li>
+            <li>摊位口述史：摆摊二十年的人</li>
+            <li>一百块赶集挑战（社区共创）</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵 -->
+  <section class="section-plain" id="creators">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Creators</span>
+          <h2>灶台作者：<em>乡村大小通吃</em>的创作者名录</h2>
+          <p>他们拍自己家的灶台，也拍隔壁村的席面。</p>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <span class="avatar a1" aria-hidden="true">吴</span>
+          <div>
+            <h3>吴阿婆的灶台</h3>
+            <div class="field">柴火饭 · 传统灶台</div>
+            <p>七十岁开始被拍摄，八十岁学会看回放。她最擅长用一口老灶做出十人份的饭，也最坚持“锅巴要留给小孩”。视频里的她话不多，但每一步都清楚。</p>
+            <div class="nums"><span>作品 <b>126</b></span><span>粉丝 <b>38.4万</b></span></div>
+            <button class="author-more" type="button" data-author="吴阿婆的灶台|贵州黔东南|柴火饭与老灶台记录者，坚持完整呈现一餐从淘米到收灶的全过程。">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <span class="avatar a2" aria-hidden="true">三</span>
+          <div>
+            <h3>三妹赶集</h3>
+            <div class="field">集市探索 · 小食测评</div>
+            <p>本地人带路型创作者，熟悉周边七个县的集日。她的视频常以“一百块能吃到什么”开场，擅长把摊位老板的故事一起拍进去，被观众称为赶集活地图。</p>
+            <div class="nums"><span>作品 <b>94</b></span><span>粉丝 <b>27.6万</b></span></div>
+            <button class="author-more" type="button" data-author="三妹赶集|云南曲靖|集市探索与乡村小食测评创作者，熟悉周边县域集日与摊位人情。">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <span class="avatar a3" aria-hidden="true">周</span>
+          <div>
+            <h3>腊味老周</h3>
+            <div class="field">腌腊手艺 · 时令食材</div>
+            <p>做了二十七年腊味的乡村手艺人，视频里几乎不露脸，只拍手和火。他会把熏料配比、晾晒天数、天气判断一一讲清，是社区里被引用最多的配方作者。</p>
+            <div class="nums"><span>作品 <b>71</b></span><span>粉丝 <b>19.8万</b></span></div>
+            <button class="author-more" type="button" data-author="腊味老周|湖南湘西|腊味手艺人，专注腌、熏、晾、收全流程记录与配方公开。">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <span class="avatar a4" aria-hidden="true">李</span>
+          <div>
+            <h3>山坳里的李奶奶</h3>
+            <div class="field">独居日常 · 家常菜</div>
+            <p>独居但不将就的代表作者。她的视频多为三菜一汤，分量小、摆盘认真，评论区常有人说“看完想给家里打电话”。她把日常过成了可以学习的样子。</p>
+            <div class="nums"><span>作品 <b>158</b></span><span>粉丝 <b>31.2万</b></span></div>
+            <button class="author-more" type="button" data-author="山坳里的李奶奶|四川雅安|独居生活与家常菜记录者，倡导小份也认真吃的生活态度。">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <span class="avatar a5" aria-hidden="true">不</span>
+          <div>
+            <h3>腌菜不将就</h3>
+            <div class="field">配方实验 · 实用技巧</div>
+            <p>把家常腌菜做成对照实验的创作者，每期固定测试变量并公开数据。他的视频节奏快、信息密度高，是乡村大小通吃里少见的“工具型内容”。</p>
+            <div class="nums"><span>作品 <b>63</b></span><span>粉丝 <b>14.5万</b></span></div>
+            <button class="author-more" type="button" data-author="腌菜不将就|重庆江津|腌菜配方实验类创作者，擅长用对照实验拆解家常手艺。">查看作者档案</button>
+          </div>
+        </article>
+        <article class="author-card">
+          <span class="avatar a6" aria-hidden="true">声</span>
+          <div>
+            <h3>灶台声场</h3>
+            <div class="field">治愈影像 · 现场收音</div>
+            <p>专注声音的创作者，几乎不加配乐，只保留柴火、水沸、切菜、碗筷的原始声响。他的作品被大量用于助眠与专注场景，也让很多人第一次认真听乡村。</p>
+            <div class="nums"><span>作品 <b>87</b></span><span>粉丝 <b>22.9万</b></span></div>
+            <button class="author-more" type="button" data-author="灶台声场|江西婺源|现场收音创作者，以无配乐的灶台声音记录乡村日常。">查看作者档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 榜单 + 评价 -->
+  <section class="section-alt" id="chart">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Rank &amp; Voices</span>
+          <h2>口碑榜与社区短评</h2>
+          <p>由播放、收藏、评论质量与社区投票综合计算，每周更新。</p>
+        </div>
+      </div>
+
+      <div class="rank-tabs" role="tablist" aria-label="榜单切换">
+        <button class="rank-tab active" type="button" data-rank="hot" role="tab" aria-selected="true">热度榜</button>
+        <button class="rank-tab" type="button" data-rank="new" role="tab" aria-selected="false">新人榜</button>
+        <button class="rank-tab" type="button" data-rank="word" role="tab" aria-selected="false">口碑榜</button>
+      </div>
+
+      <div class="rank-list" id="rankList">
+        <div class="rank-item"><span class="rank-no">1</span><div><h4>赶集日：一条街吃过去要多少钱</h4><small>三妹赶集 · 集市探索</small></div><span class="rank-score">46.2万播放</span></div>
+        <div class="rank-item"><span class="rank-no">2</span><div><h4>一锅柴火饭的三小时：从淘米到刮锅巴</h4><small>吴阿婆的灶台 · 柴火饭</small></div><span class="rank-score">42.6万播放</span></div>
+        <div class="rank-item"><span class="rank-no">3</span><div><h4>办一场三十桌的村宴，需要多少人手？</h4><small>村宴摄影组 · 幕后</small></div><span class="rank-score">35.7万播放</span></div>
+        <div class="rank-item"><span class="rank-no">4</span><div><h4>腊味晒满屋檐的那个下午</h4><small>腊味老周 · 在地文化</small></div><span class="rank-score">31.4万播放</span></div>
+        <div class="rank-item"><span class="rank-no">5</span><div><h4>山里的早餐：五点起床的生火声</h4><small>灶台声场 · 治愈影像</small></div><span class="rank-score">28.9万播放</span></div>
+      </div>
+
+      <div style="height:26px;"></div>
+
+      <div class="comment-wrap">
+        <article class="comment">
+          <div class="who"><span class="avatar a2" aria-hidden="true">阿</span><div><b>阿杏</b><br><span>追更 2 年</span></div></div>
+          <p>看吴阿婆做饭会安静下来。她刮锅巴那一下，我小时候在姥姥家听过一模一样的声音。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar a4" aria-hidden="true">老</span><div><b>老井</b><br><span>腌菜爱好者</span></div></div>
+          <p>腌菜不将就那期对照实验太实用了，我按他的比例做，第一次没起白花，收藏了三遍。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar a1" aria-hidden="true">小</span><div><b>小满</b><br><span>城市观众</span></div></div>
+          <p>赶集那期节奏很好，摊主的口音和笑都很真，不是那种摆拍的乡土风。希望多做西南的集。</p>
+        </article>
+        <div class="comment quote-block">
+          <p>“我原本只是想学做八宝饭，结果把李奶奶所有视频都看完了。她一个人吃饭也摆三个盘子，这件事比菜谱更打动我。”</p>
+          <cite>—— 社区用户 林间有风，来自《乡村大小通吃》观众留言</cite>
+        </div>
+        <article class="comment">
+          <div class="who"><span class="avatar a5" aria-hidden="true">南</span><div><b>南坡</b><br><span>投稿作者</span></div></div>
+          <p>投过一次稿，编辑帮我调了收音还标了村落来源。这种尊重让人愿意继续拍下去。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar a3" aria-hidden="true">铁</span><div><b>铁锅炖</b><br><span>厨艺从业者</span></div></div>
+          <p>村宴后厨那期的排菜逻辑很专业，三十桌的上菜顺序讲得明白，同行看了都在转。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar a6" aria-hidden="true">夜</span><div><b>夜航</b><br><span>助眠用户</span></div></div>
+          <p>灶台声场是我的睡前固定节目。没有配乐，只有火声和水声，比白噪音舒服太多。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 + FAQ + 合作 -->
+  <section class="section-plain" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">News &amp; Help</span>
+          <h2>企业动态与常见问题</h2>
+          <p>官方发布、更新日志与投稿帮助，都在这里。</p>
+        </div>
+      </div>
+
+      <div class="news-list">
+        <div class="news-item">
+          <span class="news-date">2026-11-24</span>
+          <div>
+            <h3>《乡村大小通吃·秋收灶台特辑》第 12 集上线</h3>
+            <p>本期走进三个秋收村落，记录抢收之后的第一顿热饭，同步开放灶台挑战报名。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <span class="news-date">2026-11-18</span>
+          <div>
+            <h3>灶台挑战创作者比赛启动报名</h3>
+            <p>面向所有乡村影像创作者，主题为“一餐的完整流程”，报名后可上传作品参与社区投票。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <span class="news-date">2026-11-09</span>
+          <div>
+            <h3>乡村食材与手艺资料库开放内测</h3>
+            <p>首批整理 120 条配方与 30 种灶台形制，支持按地域、时令、手艺类型检索。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <span class="news-date">2026-10-30</span>
+          <div>
+            <h3>官网投稿入口升级，支持素材直传与进度查询</h3>
+            <p>投稿后可在线查看审核进度，通过的素材将获得剪辑与正版授权支持。</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="height:30px;"></div>
+
+      <div class="faq-list">
+        <details><summary>投稿需要什么条件？手机拍的可以吗？</summary><div class="faq-body">不限设备，手机拍摄也可以。我们更看重内容是否完整、画面是否稳定、被拍摄者是否知情同意。建议提交一餐从备菜到收灶的完整素材，时长不少于 5 分钟。</div></details>
+        <details><summary>投稿后多久会有回复？</summary><div class="faq-body">一般在 7 个工作日内给出初审结果，通过后会进入剪辑与授权沟通环节。未通过的投稿也会收到简要建议，方便你下次调整。</div></details>
+        <details><summary>视频里的配方可以商用吗？</summary><div class="faq-body">社区公开的配方仅供个人学习与家庭使用。如需商用，请通过投稿页面的联系渠道申请授权，我们会与配方提供者确认后再答复。</div></details>
+        <details><summary>为什么有的视频没有配乐？</summary><div class="faq-body">部分栏目刻意保留现场声，比如《灶台声场》。这是乡村大小通吃的风格选择之一，目的是让观众听见真实环境，而不是被音乐带着走。</div></details>
+        <details><summary>可以在官网下载视频吗？</summary><div class="faq-body">出于对拍摄对象与创作者的尊重，正片默认不提供下载。确有教学或公益用途，可通过联系表单说明用途申请。</div></details>
+        <details><summary>灶台挑战怎么投票？</summary><div class="faq-body">报名并通过审核的作品会进入专题页，社区用户可每日投票。评审由品牌影像组与签约创作者共同组成，投票与评审各占一半权重。</div></details>
+      </div>
+
+      <div style="height:30px;"></div>
+
+      <div class="partner-wall">
+        <div class="partner">县域文旅协作<small>在地文化支持</small></div>
+        <div class="partner">乡村手艺合作社<small>内容共建</small></div>
+        <div class="partner">农产品区域品牌<small>食材溯源合作</small></div>
+        <div class="partner">高校纪录影像工作坊<small>创作者培养</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- M13 投稿 / 联系 -->
+  <section>
+    <div class="wrap">
+      <div class="submit-band">
+        <div>
+          <h2>把你家灶台上的那一餐，交给乡村大小通吃</h2>
+          <p>无论是一桌三十人的村宴，还是一碗只给自己的面，都欢迎上传。我们提供剪辑协助、正版授权与社区展映，让真实的乡村影像被更多人看到。</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn" type="button" data-open="submitModal">立即投稿</button>
+          <button class="btn" type="button" data-open="contactModal" style="background:transparent;border-color:#fff;color:#fff;">联系我们</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>乡村大小通吃</b>
+        <p>乡村大小通吃官方网站 · 一家专注乡村美食与乡土生活记录的原创视频品牌，持续运营乡村内容生态，坚持真实、温暖、有出处的影像表达。</p>
+        <p style="margin-top:10px;">合作邮箱：hello@xiangtong-food.example<br>投稿与合作请通过官网表单提交</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <div class="foot-links">
+          <a href="#videos">视频专区</a>
+          <a href="#topics">专题企划</a>
+          <a href="#creators">创作者名录</a>
+          <a href="#chart">口碑榜</a>
+        </div>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <div class="foot-links">
+          <a href="#about">品牌介绍</a>
+          <a href="#story">品牌故事</a>
+          <a href="#faq">常见问题</a>
+          <a href="#faq">企业动态</a>
+        </div>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <div class="foot-links">
+          <a href="#" data-open="submitModal">我要投稿</a>
+          <a href="#" data-open="contactModal">联系与反馈</a>
+          <a href="#" data-open="contactModal">商务合作</a>
+          <a href="#top">回到顶部</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 乡村大小通吃（示例品牌） 版权所有 · 持续运营中</span>
+      <span>备案号：示例备案 0000000 号 · 本页为品牌官网演示页面</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿至乡村大小通吃</h3>
+    <p>请留下作品简介与联系方式，编辑部会在 7 个工作日内回复。</p>
+    <input type="text" id="submitName" placeholder="你的昵称 / 村落名称">
+    <textarea id="submitDesc" placeholder="作品简介：拍的是哪一餐？在哪里？大概时长？"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal">
+    <h3 id="contactTitle">联系与反馈</h3>
+    <p>内容纠错、授权咨询、合作洽谈，都可以从这里开始。</p>
+    <p class="mini">合作邮箱：hello@xiangtong-food.example</p>
+    <textarea id="contactMsg" placeholder="请描述你的事项，我们会尽快回复。"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="contactSend">发送</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">作者档案</h3>
+    <p id="authorBody">—</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="commentTitle">
+  <div class="modal">
+    <h3 id="commentTitle">写下你的评论</h3>
+    <p>分享你对这条乡村视频的感受或补充经验。</p>
+    <textarea id="commentText" placeholder="例如：我们那边熏腊肉会加柏树枝，味道更清。"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="commentSend">发布</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 780){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索前端反馈 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var searchIndex = [
+    '柴火饭','腊味','赶集','村宴','八宝饭','腌菜','灶台','独居奶奶','早餐','声场','食材','配方'
+  ];
+  function doSearch(){
+    var q = (searchInput && searchInput.value || '').trim();
+    if(!q){
+      if(searchFeedback) searchFeedback.textContent = '请输入关键词，例如：柴火饭、腊味、赶集。';
+      return;
+    }
+    var hit = searchIndex.some(function(k){ return k.indexOf(q) !== -1 || q.indexOf(k) !== -1; });
+    if(searchFeedback){
+      searchFeedback.textContent = hit
+        ? '为你找到与「' + q + '」相关的内容，已高亮视频专区，滚动查看。'
+        : '暂未匹配到「' + q + '」，可尝试柴火饭、腊味、赶集、村宴等关键词。';
+    }
+    if(hit){
+      var target = document.getElementById('videos');
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput) searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var on = likeBtn.classList.toggle('is-on');
+      var span = likeBtn.querySelector('span');
+      if(span){
+        var raw = span.textContent.replace(/[^\d.]/g,'');
+        var num = parseFloat(raw);
+        if(!isNaN(num)){
+          var unit = span.textContent.indexOf('万') !== -1 ? '万' : '';
+          var next = on ? num + 0.1 : Math.max(0, num - 0.1);
+          span.textContent = (unit ? next.toFixed(1) : Math.round(next)) + unit;
+        }
+      }
+      toast(on ? '已点赞，感谢支持原创乡村影像' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var favOn = favBtn.classList.toggle('is-on');
+      favBtn.textContent = favOn ? '★ 已收藏' : '☆ 收藏';
+      toast(favOn ? '已收藏到你的乡村食谱夹' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* ---------- 复制链接 / 分享 ---------- */
+  document.addEventListener('click', function(e){
+    var shareBtn = e.target.closest('[data-share]');
+    if(shareBtn){
+      var url = 'https://xiangtong.example/videos';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('链接已复制，可分享给同好');
+        }).catch(function(){
+          toast('复制失败，可手动复制地址栏链接');
+        });
+      }else{
+        toast('当前浏览器不支持自动复制，请手动复制链接');
+      }
+    }
+  });
+
+  /* ---------- 弹窗系统 ---------- */
+  var modals = document.querySelectorAll('.modal-mask');
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    modals.forEach(function(x){ x.classList.remove('open'); });
+    m.classList.add('open');
+    var first = m.querySelector('input, textarea, button');
+    if(first) setTimeout(function(){ first.focus(); }, 60);
+  }
+  function closeModals(){
+    modals.forEach(function(x){ x.classList.remove('open'); });
+  }
+  document.addEventListener('click', function(e){
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      e.preventDefault();
+      openModal(opener.getAttribute('data-open'));
+      return;
+    }
+    if(e.target.closest('[data-close]')){
+      closeModals();
+      return;
+    }
+    if(e.target.classList && e.target.classList.contains('modal-mask')){
+      closeModals();
+    }
+    var commentBtn = e.target.closest('[data-comment]');
+    if(commentBtn){
+      openModal('commentModal');
+      return;
+    }
+    var authorBtn = e.target.closest('[data-author]');
+    if(authorBtn){
+      var parts = authorBtn.getAttribute('data-author').split('|');
+      var titleEl = document.getElementById('authorTitle');
+      var bodyEl = document.getElementById('authorBody');
+      if(titleEl) titleEl.textContent = parts[0] + ' · 作者档案';
+      if(bodyEl) bodyEl.textContent = '所在地区：' + (parts[1] || '—') + '。' + (parts[2] || '');
+      openModal('authorModal');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModals();
+  });
+
+  /* ---------- 提交类按钮 ---------- */
+  var submitSend = document.getElementById('submitSend');
+  if(submitSend) submitSend.addEventListener('click', function(){
+    var name = (document.getElementById('submitName') || {}).value || '';
+    var desc = (document.getElementById('submitDesc') || {}).value || '';
+    if(!name.trim() || !desc.trim()){
+      toast('请填写昵称与作品简介后再提交');
+      return;
+    }
+    closeModals();
+    toast('投稿已提交，编辑部会在 7 个工作日内回复');
+  });
+
+  var contactSend = document.getElementById('contactSend');
+  if(contactSend) contactSend.addEventListener('click', function(){
+    var msg = (document.getElementById('contactMsg') || {}).value || '';
+    if(!msg.trim()){
+      toast('请先描述你的事项');
+      return;
+    }
+    closeModals();
+    toast('信息已发送，感谢你的反馈');
+  });
+
+  var commentSend = document.getElementById('commentSend');
+  if(commentSend) commentSend.addEventListener('click', function(){
+    var txt = (document.getElementById('commentText') || {}).value || '';
+    if(!txt.trim()){
+      toast('评论内容不能为空');
+      return;
+    }
+    closeModals();
+    toast('评论已发布，感谢你的经验补充');
+  });
+
+  /* ---------- 榜单切换 ---------- */
+  var rankData = {
+    hot: [
+      ['赶集日：一条街吃过去要多少钱','三妹赶集 · 集市探索','46.2万播放'],
+      ['一锅柴火饭的三小时：从淘米到刮锅巴','吴阿婆的灶台 · 柴火饭','42.6万播放'],
+      ['办一场三十桌的村宴，需要多少人手？','村宴摄影组 · 幕后','35.7万播放'],
+      ['腊味晒满屋檐的那个下午','腊味老周 · 在地文化','31.4万播放'],
+      ['山里的早餐：五点起床的生火声','灶台声场 · 治愈影像','28.9万播放']
+    ],
+    new: [
+      ['第一次拍我家灶台：从紧张到上手','新作者 小院阿青','8.2万播放'],
+      ['镇上豆腐坊的凌晨三点','新作者 豆香记','6.7万播放'],
+      ['我用一百块办了一桌家常菜','新作者 阿禾','5.9万播放'],
+      ['外婆的腌萝卜，今年终于学会了','新作者 冬冬','5.1万播放'],
+      ['村小门口的炸串摊','新作者 树下','4.4万播放']
+    ],
+    word: [
+      ['独居奶奶的三菜一汤','山坳里的李奶奶 · 日常记录','口碑 9.8'],
+      ['腌菜方子的十一版对照实验','腌菜不将就 · 实用技巧','口碑 9.6'],
+      ['三十桌村宴的排菜逻辑','村宴摄影组 · 行业观察','口碑 9.5'],
+      ['没有配乐的一餐','灶台声场 · 治愈影像','口碑 9.4'],
+      ['腊味熏制的四十天','腊味老周 · 手艺记录','口碑 9.3']
+    ]
+  };
+  var rankList = document.getElementById('rankList');
+  document.querySelectorAll('.rank-tab').forEach(function(tab){
+    tab.addEventListener('click', function(){
+      document.querySelectorAll('.rank-tab').forEach(function(t){
+        t.classList.remove('active');
+        t.setAttribute('aria-selected','false');
+      });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      var key = tab.getAttribute('data-rank');
+      var rows = rankData[key] || [];
+      if(!rankList) return;
+      rankList.innerHTML = rows.map(function(row, i){
+        return '<div class="rank-item"><span class="rank-no">' + (i+1) + '</span><div><h4>' +
+          row[0] + '</h4><small>' + row[1] + '</small></div><span class="rank-score">' + row[2] + '</span></div>';
+      }).join('');
+    });
+  });
+
+  /* ---------- 数字滚动 ---------- */
+  var counted = false;
+  function runCount(){
+    if(counted) return;
+    counted = true;
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var start = null;
+      var dur = 1100;
+      function step(ts){
+        if(!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased).toLocaleString('zh-CN');
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var statEl = document.querySelector('.hero-stats');
+    if(statEl){
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(en){ if(en.isIntersecting) runCount(); });
+      }, {threshold: .3});
+      io.observe(statEl);
+    }
+  }else{
+    runCount();
+  }
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  if(toTop) toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+                                                                                                                     </html>
